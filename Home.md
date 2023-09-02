@@ -1,1 +1,1 @@
-Welcome to the slate wiki! BY: MOHAMMED ISRAIL
+Welcome to the slate wiki! BY: BB00x
